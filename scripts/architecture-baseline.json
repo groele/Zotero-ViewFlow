@@ -4,8 +4,15 @@
   "capturedAt": "2026-11-13",
   "debtCleared": true,
   "note": "Known §5.9 debt. Listed files may stay at or below the recorded line count, but must never grow; any other source file above 360 lines fails the guard. Remove an entry only after splitting that module below 360 lines. Every entry must still exist and must still exceed the ceiling - stale entries are rejected by the baseline integrity test.",
-  "lastReleasedVersion": "17.0.0",
+  "lastReleasedVersion": "17.0.1",
   "splitHistory": [
+    {
+      "version": "17.0.1",
+      "date": "2026-11-29",
+      "resolved": [
+        "Removed custom 0.95em font-size override on Item Pane collapsible-section headers so ViewFlow headings match Zotero native typography"
+      ]
+    },
     {
       "version": "17.0.0",
       "date": "2026-11-13",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 17.0.1 — 2026-11-29
+
+- Align Item Pane section header typography with Zotero native `collapsible-section` defaults by removing the custom `font-size: 0.95em` override on `.head .title` for Citation Preview and Citation Reverse Lookup sections.
+
 ## 17.0.0 — 2026-11-13
 
 - Unified Major Release `v17.0.0` across the Zotero Flow suite with synchronized manifest, package, baseline, UI badges, release feed, and SHA-512 checksums.
